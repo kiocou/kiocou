@@ -11,4 +11,4 @@
 
 ### 博客
 
-改版中。
+[KIOCO 博客](https://kiocou.github.io/) · 开发笔记与项目文章
